@@ -15,10 +15,10 @@ Bu proje, HTML, CSS ve JavaScript kullanarak oluşturduğum bir Instagram giriş
 ## Nasıl Çalıştırılır?
 1. Bu projeyi bilgisayarınıza klonlayın:
    ```bash
-   git clone https://github.com/kullaniciadi/instagram-login-clone.git
+   git clone https://github.com/nurlancoder/Login-page.git
 
 2. Proje klasörüne gidin:
-cd instagram-login-clone
+cd Login-page
 
 3. index.html dosyasını tarayıcınızda açın:
 index.html dosyasını bir tarayıcıya sürükleyip bırakın veya tarayıcınızın adres çubuğuna dosyanın yolunu girin.
