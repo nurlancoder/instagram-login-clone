@@ -1,24 +1,25 @@
-# İnstagram Giriş Sayfası Klonu
+# Instagram Login Clone
 
-Bu proje, HTML, CSS ve JavaScript kullanarak oluşturduğum bir Instagram giriş sayfası klonudur. Tasarım, hem mobil cihazlar hem de masaüstü bilgisayarlar için duyarlı (responsive) olarak geliştirilmiştir. Ayrıca, giriş bilgileri validasyonu için temel düzeyde JavaScript kullanılmıştır.
+A front-end practice project: a responsive login page modelled on Instagram's, in a single HTML file with no dependencies. The interface is in Turkish.
 
-## Özellikler
-- İnstagram giriş sayfasının benzer bir arayüz tasarımı.
-- Mobil ve masaüstü cihazlarla uyumlu, responsive tasarım.
-- JavaScript ile form validasyonu (boş alan kontrolü, hatalı giriş uyarısı).
+- Two-column layout that adapts to screens up to 768 px wide
+- Animated gradient background
+- Small script that handles the form button and shows a message
 
-## Teknolojiler
-- **HTML5**: Sayfa yapısını oluşturmak için kullanıldı.
-- **CSS3**: Tasarım ve düzenlemeler için kullanıldı (Flexbox, Grid).
-- **JavaScript**: Form validasyonu ve etkileşimler için kullanıldı.
+The page is a layout exercise. It does not send or store anything that is typed into it.
 
-## Nasıl Çalıştırılır?
-1. Bu projeyi bilgisayarınıza klonlayın:
-   ```bash
-   git clone https://github.com/nurlancoder/Login-page.git
+## Run it
 
-2. Proje klasörüne gidin:
-cd Login-page
+```bash
+git clone https://github.com/nurlancoder/instagram-login-clone.git
+```
 
-3. index.html dosyasını tarayıcınızda açın:
-index.html dosyasını bir tarayıcıya sürükleyip bırakın veya tarayıcınızın adres çubuğuna dosyanın yolunu girin.
+Open `index.html` in a browser.
+
+## Disclaimer
+
+Not affiliated with Instagram or Meta. The Instagram name and logo belong to their owner. Do not enter real credentials.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
